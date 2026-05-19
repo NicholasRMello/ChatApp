@@ -1,0 +1,155 @@
+/* General page styles */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f1f1f1;
+  margin: 0;
+  padding: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Header for chat.html */
+header {
+  background-color: #333;
+  color: #fff;
+  padding: 10px;
+  text-align: center;
+  font-size: 24px;
+}
+
+header a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  margin-left: 16px;
+}
+
+/* Message display */
+#messages {
+  height: 80vh;
+  overflow-y: auto;
+  padding: 10px;
+}
+
+.message-container {
+  margin-bottom: 15px;
+}
+
+.username {
+  font-weight: bold;
+  margin-bottom: 3px;
+  color: #333;
+}
+
+.message {
+  background-color: #e0e0e0;
+  padding: 10px;
+  border-radius: 5px;
+  display: inline-block;
+  max-width: 70%;
+  word-wrap: break-word;
+}
+
+/* Chat input section */
+.chat-input {
+  display: flex;
+  padding: 10px;
+  background-color: #fff;
+  border-top: 1px solid #ccc;
+}
+
+.chat-input input[type="text"] {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.chat-input button {
+  padding: 10px 20px;
+  margin-left: 10px;
+  font-size: 16px;
+  background-color: #333;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.chat-input button:hover {
+  background-color: #555;
+}
+
+/* Styles specific to index.html */
+.index-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: linear-gradient(180deg, #f5f5f5 0%, #ececec 100%);
+}
+
+.join-card {
+  width: min(92vw, 420px);
+  background: #fff;
+  border: 1px solid #d9d9d9;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.08);
+}
+
+.index-body h1 {
+  margin: 0 0 12px;
+  color: #333;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #666;
+}
+
+.join-copy {
+  margin: 0 0 24px;
+  color: #555;
+  line-height: 1.5;
+}
+
+.index-body form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.join-form label {
+  font-size: 14px;
+  color: #333;
+}
+
+.index-body input[type="text"] {
+  padding: 10px;
+  font-size: 16px;
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.index-body button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #333;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.index-body button:hover {
+  background-color: #555;
+}

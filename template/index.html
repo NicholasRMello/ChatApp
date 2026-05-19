@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Join Chat</title>
+  <link rel="stylesheet" href="/static/css/styles.css" />
+</head>
+<body class="index-body">
+  <main class="join-card">
+    <p class="eyebrow">Chat Room</p>
+    <h1>Join a room</h1>
+    <p class="join-copy">Pick a room name and jump straight into the conversation.</p>
+
+    <form action="/chat" method="GET" class="join-form">
+      <label for="room">Room name</label>
+      <input id="room" name="room" type="text" autocomplete="off" required />
+      <button type="submit">Enter room</button>
+    </form>
+  </main>
+</body>
+</html>
